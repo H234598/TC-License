@@ -1,7 +1,9 @@
 # TC-License / TC-Lizenz 1.0
 
-**Software:** Das in diesem Repository bereitgestellte Projekt  
-**Lizenzgeber:** H234598  
+**Software:** Das in diesem Repository bereitgestellte Projekt
+
+**Lizenzgeber:** H234598
+
 **Kontakt für Lizenzanfragen:** [Lizenzanfragen auf GitHub](https://github.com/H234598/TC-License/issues/1)
 
 ## 1. Geltungsbereich
